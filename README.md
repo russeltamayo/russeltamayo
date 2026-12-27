@@ -1,8 +1,8 @@
 ##  About Me
 
--  **Frontend Enthusiast**: I enjoy crafting interactive and user-friendly with the goal of making great user experience.
+-  **Frontend Enthusiast**: I enjoy developing interactive and user-friendly interfaces with the goal of making great user experience.
 -  **Backend Developer**: I'm also dedicated to building robust and scalable backend systems.
--  **Current Project**: Developing an information system using web technologies.
+-  **Current Project**: dev tooling with golang.
 
 ##  Skills
 
