@@ -6,9 +6,9 @@
 
 ##  Skills
 
-- **Frontend Development**: TypeScript/JavaScript, vuejs, React, UIKit, TailwindCSS
-- **Backend Development**: PHP, Java, Laravel, Spring Framework, RESTful APIs
-- **Database Management**: MySQL, PostgreSQL
+- **Frontend Development**: TypeScript/JavaScript, vuejs, React, UIKit, TailwindCSS,
+- **Backend Development**: PHP, Java, Laravel, Spring Framework, Node.js, RESTful APIs
+- **Database Management**: MySQL, PostgreSQL, MongoDB
 - **Other Technologies**: Git, Linux
 
 ##  Learning & Growth
